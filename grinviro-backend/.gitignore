@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg
+*.egg-info/
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+db.sqlite3
+
+# Environment variables
+.env
+.env.*
+.flaskenv
+
+# Uploaded files
+/uploads/
+/media/
+
+# Build artifacts
+dist/
+build/
+*.whl
+
+# Test related
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Docker
+docker-compose.override.yml
+*.pem # Private keys, if used with Docker secrets or volumes
